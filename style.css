@@ -1,0 +1,294 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #0779e4;
+    --dark-grey: #333;
+    --light-grey: #f4f4f4;
+    --text-color: #333;
+    --light-text-color: #555;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light-grey);
+    color: var(--text-color);
+}
+
+/* --- Layout Container --- */
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: var(--dark-grey);
+    color: #fff;
+    padding: 20px 0;
+    border-bottom: var(--primary-color) 3px solid;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header nav li {
+    display: inline;
+    padding: 0 20px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+header nav a:hover {
+    color: var(--primary-color);
+}
+
+header .active a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* --- Main Content Area --- */
+.main-content {
+    padding: 20px;
+    background: #fff;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.main-content h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+/* --- Homepage Hero Section --- */
+.hero-section {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.profile-photo-centered {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.hero-name {
+    font-size: 2.5em;
+    color: var(--dark-grey);
+    margin: 10px 0 5px 0;
+}
+
+.hero-achievement {
+    font-size: 1.2em;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 30px;
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #eef;
+    border-radius: 20px;
+}
+
+.about-description {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: var(--light-text-color);
+    font-size: 1.1em;
+}
+
+/* --- Academic Timeline Section --- */
+.academic-timeline {
+    position: relative;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px 0;
+}
+
+.academic-timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--primary-color);
+    border-radius: 3px;
+}
+
+.timeline-item {
+    margin-bottom: 20px;
+    position: relative;
+    padding-left: 50px;
+}
+
+.timeline-dot {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    width: 21px;
+    height: 21px;
+    background: white;
+    border: 3px solid var(--primary-color);
+    border-radius: 50%;
+}
+
+.timeline-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--primary-color);
+}
+
+.timeline-content h3 {
+    margin-top: 0;
+    color: var(--dark-grey);
+}
+
+.timeline-date {
+    display: inline-block;
+    background-color: #eef;
+    color: var(--primary-color);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    margin: 5px 0 0;
+    color: var(--light-text-color);
+}
+
+/* --- Academic Detail Boxes Styles --- */
+.detail-boxes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.detail-box {
+    flex: 1;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    min-width: 150px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.detail-box:hover {
+    transform: translateY(-3px);
+    background-color: #f1f1f1;
+}
+
+.box-icon {
+    font-size: 2em;
+}
+
+.detail-box h4 {
+    margin: 5px 0 5px 0;
+    font-size: 0.9em;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.detail-box p {
+    margin: 0;
+    font-size: 1em;
+    font-weight: bold;
+    color: #333;
+}
+
+
+/* --- Hobbies Box Section --- */
+.hobby-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.hobby-list li {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid var(--primary-color);
+    transition: transform 0.2s, box-shadow 0.2s;
+    flex-basis: calc(33.333% - 40px);
+    box-sizing: border-box;
+}
+
+.hobby-list li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hobby-list h3 {
+    margin-top: 0;
+    color: var(--dark-grey);
+}
+
+.hobby-list p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    header .container {
+        flex-direction: column;
+    }
+    
+    header h1 {
+        margin-bottom: 10px;
+    }
+
+    .hobby-list li {
+        flex-basis: 100%;
+    }
+
+    .detail-boxes {
+        flex-direction: column;
+    }
+}
